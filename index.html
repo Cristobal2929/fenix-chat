@@ -372,7 +372,7 @@
    3. Pon aquí ese nombre exacto. Si tu función se llama distinto,
       cámbialo — si no, la llamada fallará.
 ============================================================ */
-const SPACE_URL = "https://cristobal299-fenix-generador-gratis.hf.space"; // ← el Space nuevo, público, sin login
+const SPACE_URL = "https://cristobal299-generador-gratis.hf.space"; // ← Space: Cristobal299/generador-gratis
 const API_NAME  = "/generar_web"; // ← coincide con api_name="/generar_web" en app.py
 
 const chat = document.getElementById('chat');
@@ -534,6 +534,7 @@ aiImageGenerateBtn.addEventListener('click', async () => {
     aiImageGenerateBtn.disabled = false;
   }
 });
+
 // ── "Nueva web": olvida la sesión actual y empieza de cero ──
 newWebBtn.addEventListener('click', () => {
   sesionEstado = '';
